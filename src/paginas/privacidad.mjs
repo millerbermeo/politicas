@@ -125,15 +125,15 @@ export default {
         ["Meta (WhatsApp Business)", "Mensajes y formularios de WhatsApp", "Número, perfil y mensajes"],
         ["Anthropic (Claude)", "Asistente de pedidos por WhatsApp, si la empresa lo activa", "Mensajes y datos del pedido de esa conversación"],
         ["Resend", "Correos de verificación y de servicio", "Correo, nombre y contenido del mensaje"],
-        ["OpenStreetMap y unpkg", "Mapas y su biblioteca", "IP y zona del mapa consultada"],
+        ["Google Maps Platform", "Mapas en la app y la web, y enlaces de mapas que abras", `IP, datos del dispositivo o navegador, identificadores, zona consultada, ubicaciones mostradas o abiertas, interacciones con el mapa y, en la app, datos de fallos y rendimiento. Aplica la <a href="https://policies.google.com/privacy" rel="noopener">Política de Privacidad de Google</a>`],
+        ["OpenStreetMap, Esri y unpkg", "Mapa alternativo y su biblioteca, si Google Maps no está disponible", "IP y, en los mapas, la zona consultada"],
         ["Proyecto OSRM", "Cálculo de rutas", "Coordenadas de la ruta e IP"],
-        ["Google Maps", "Solo si abres un enlace de mapas", "Lo que indique Google en su política"],
         ["Servidores y almacenamiento", "Base de datos, archivos e imágenes", `Datos del servicio. Proveedor: ${dato("proveedores", "infraestructura")}`],
       ])}
       <p>También podemos entregar datos a autoridades cuando la ley lo exija, o a un sucesor si el negocio cambia de titular, manteniendo estas garantías. <strong>No vendemos datos personales.</strong></p>
     `),
     seccion("internacional", "Transferencias internacionales", `
-      <p>Algunos proveedores tratan datos fuera de Colombia, principalmente en Estados Unidos. Hacemos estas transmisiones y transferencias con tu autorización, con contratos o con otras garantías que exige la ley colombiana.</p>
+      <p>Algunos proveedores, como Google (incluido Google Maps Platform), tratan datos fuera de Colombia, principalmente en Estados Unidos. Hacemos estas transmisiones y transferencias con tu autorización, con contratos o con otras garantías que exige la ley colombiana.</p>
     `),
     seccion("conservacion", "Cuánto tiempo conservamos los datos", `
       ${tabla(["Dato", "Plazo"], [

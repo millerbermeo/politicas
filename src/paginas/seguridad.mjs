@@ -47,12 +47,16 @@ export default {
         ["Otro contenido del usuario (reseñas)", SI, SI, "Opcional", "Funciones de la app"],
         ["Otras acciones (favoritos, turnos, disponibilidad)", SI, NO, "Según la función", "Funciones de la app"],
         ["ID de dispositivo u otros (token de notificaciones)", SI, NO, "Para recibir avisos", "Comunicaciones, seguridad"],
+        ["ID de dispositivo u otros (identificador del SDK de Google Maps)", SI, SI, "Al usar mapas de Google", "Analíticas"],
+        ["Interacciones con la app (movimiento y zoom del mapa)", SI, SI, "Al usar mapas de Google", "Analíticas"],
+        ["Registros de fallos (SDK de Google Maps)", SI, SI, "Al usar mapas de Google", "Analíticas"],
       ])}
+      <p>El SDK de Google Maps también recoge la dirección IP, el modelo y sistema del dispositivo y la versión del SDK. Google usa estos datos para medir el uso y mejorar la estabilidad y sus servicios, conforme a la <a href="https://policies.google.com/privacy" rel="noopener">Política de Privacidad de Google</a>.</p>
       <h3>Datos que no se recogen</h3>
-      <p>Información de pago con tarjeta, salud y actividad física, SMS, correos del usuario, contactos, calendario, música, apps instaladas, historial web, historial de búsqueda en la app, registros de fallos y diagnósticos, e identificador publicitario.</p>
+      <p>Información de pago con tarjeta, salud y actividad física, SMS, correos del usuario, contactos, calendario, música, apps instaladas, historial web, historial de búsqueda en la app e identificador publicitario.</p>
     `),
     seccion("apple", "App Store: privacidad de la app", `
-      <p>Todos estos datos están vinculados a la identidad del usuario. Ninguno se usa para rastrear ni para publicidad.</p>
+      <p>Salvo donde se indica, estos datos están vinculados a la identidad del usuario. Ninguno se usa para rastrear ni para publicidad.</p>
       ${tabla(["Categoría de Apple", "Datos", "Uso"], [
         ["Información de contacto", "Nombre, correo, teléfono, dirección física", "Funcionalidad de la app"],
         ["Ubicación", "Precisa y aproximada", "Funcionalidad de la app"],
@@ -60,8 +64,12 @@ export default {
         ["Identificadores", "ID de usuario e ID de dispositivo (token de notificaciones)", "Funcionalidad de la app"],
         ["Compras", "Historial de compras (pedidos)", "Funcionalidad de la app"],
         ["Información financiera", "Otra información financiera (cuotas, liquidaciones, comprobantes)", "Funcionalidad de la app"],
+        ["Identificadores (SDK de Google Maps)", "ID de dispositivo", "Analíticas y funcionalidad de la app"],
+        ["Otros datos (SDK de Google Maps)", "Otros tipos de datos", "Analíticas"],
+        ["Datos de uso (SDK de Google Maps)", "Interacción con el producto. No vinculada a la identidad", "Analíticas"],
+        ["Diagnósticos (SDK de Google Maps)", "Datos de fallos y rendimiento. No vinculados a la identidad", "Analíticas"],
       ])}
-      <p>No se declaran: salud y actividad física, información sensible, contactos, historial de navegación o búsqueda, diagnósticos, datos de uso con fines de análisis, ni datos de pago con tarjeta.</p>
+      <p>No se declaran: salud y actividad física, información sensible, contactos, historial de navegación o búsqueda, ni datos de pago con tarjeta.</p>
     `),
     seccion("permisos", "Permisos que solicita la app", `
       ${tabla(["Permiso", "Sistema", "Motivo"], [
