@@ -84,6 +84,15 @@ export default {
       <h3>Enlace de seguimiento</h3>
       <p>El cliente puede recibir un enlace de vigencia limitada, ${esc(retencion.enlaceSeguimiento)}. Quien lo tenga puede ver el nombre y la foto del domiciliario, su posición y recorrido, y el destino. No lo compartas con otras personas.</p>
     `),
+    seccion("google-maps", "Google Maps", `
+      <p>La app y los paneles web usan <strong>Google Maps Platform</strong> para mostrar mapas, ubicar tu punto de entrega o el de tu local, buscar direcciones, calcular rutas y distancias, y seguir la entrega.</p>
+      ${lista([
+        "Al usar un mapa, tu dispositivo se conecta con Google y le envía datos como tu dirección IP, la zona consultada y, según la función, las coordenadas o el texto de la dirección que buscas.",
+        "Google trata esos datos según su <a href=\"https://policies.google.com/privacy\" rel=\"noopener\" target=\"_blank\">Política de Privacidad</a> y los <a href=\"https://cloud.google.com/maps-platform/terms\" rel=\"noopener\" target=\"_blank\">Términos de Google Maps Platform</a>. Al usar los mapas también aceptas los <a href=\"https://maps.google.com/help/terms_maps/\" rel=\"noopener\" target=\"_blank\">Términos adicionales de Google Maps</a>.",
+        "Solo enviamos a Google lo necesario para la función de mapa que usas. No usamos Google Maps para publicidad.",
+        "Puedes negar el permiso de ubicación y fijar el punto o escribir la dirección a mano en varias funciones.",
+      ])}
+    `),
     seccion("permisos", "Permisos del teléfono", `
       ${tabla(["Permiso", "Para qué", "Si lo niegas"], [
         ["Ubicación", "Cercanía, puntos en el mapa y entregas", "Puedes fijar el punto a mano en varias funciones."],
