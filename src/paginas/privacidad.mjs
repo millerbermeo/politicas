@@ -84,6 +84,15 @@ export default {
       <h3>Enlace de seguimiento</h3>
       <p>El cliente puede recibir un enlace de vigencia limitada, ${esc(retencion.enlaceSeguimiento)}. Quien lo tenga puede ver el nombre y la foto del domiciliario, su posición y recorrido, y el destino. No lo compartas con otras personas.</p>
     `),
+    seccion("google-maps", "Google Maps", `
+      <p>La app y los paneles web usan <strong>Google Maps Platform</strong> para mostrar mapas, ubicar tu punto de entrega o el de tu local, buscar direcciones, calcular rutas y distancias, y seguir la entrega.</p>
+      ${lista([
+        "Al usar un mapa, tu dispositivo se conecta con Google y le envía datos como tu dirección IP, la zona consultada y, según la función, las coordenadas o el texto de la dirección que buscas.",
+        "Google trata esos datos según su <a href=\"https://policies.google.com/privacy\" rel=\"noopener\" target=\"_blank\">Política de Privacidad</a> y los <a href=\"https://cloud.google.com/maps-platform/terms\" rel=\"noopener\" target=\"_blank\">Términos de Google Maps Platform</a>. Al usar los mapas también aceptas los <a href=\"https://maps.google.com/help/terms_maps/\" rel=\"noopener\" target=\"_blank\">Términos adicionales de Google Maps</a>.",
+        "Solo enviamos a Google lo necesario para la función de mapa que usas. No usamos Google Maps para publicidad.",
+        "Puedes negar el permiso de ubicación y fijar el punto o escribir la dirección a mano en varias funciones.",
+      ])}
+    `),
     seccion("permisos", "Permisos del teléfono", `
       ${tabla(["Permiso", "Para qué", "Si lo niegas"], [
         ["Ubicación", "Cercanía, puntos en el mapa y entregas", "Puedes fijar el punto a mano en varias funciones."],
@@ -125,9 +134,7 @@ export default {
         ["Meta (WhatsApp Business)", "Mensajes y formularios de WhatsApp", "Número, perfil y mensajes"],
         ["Anthropic (Claude)", "Asistente de pedidos por WhatsApp, si la empresa lo activa", "Mensajes y datos del pedido de esa conversación"],
         ["Resend", "Correos de verificación y de servicio", "Correo, nombre y contenido del mensaje"],
-        ["OpenStreetMap y unpkg", "Mapas y su biblioteca", "IP y zona del mapa consultada"],
-        ["Proyecto OSRM", "Cálculo de rutas", "Coordenadas de la ruta e IP"],
-        ["Google Maps", "Solo si abres un enlace de mapas", "Lo que indique Google en su política"],
+        ["Google Maps Platform (Google LLC)", "Mostrar mapas, buscar y autocompletar direcciones, convertir direcciones en coordenadas, calcular rutas y distancias, y abrir enlaces de mapas", "Coordenadas, direcciones o textos que buscas, origen y destino de la ruta, zona del mapa consultada, dirección IP y datos técnicos del dispositivo"],
         ["Servidores y almacenamiento", "Base de datos, archivos e imágenes", `Datos del servicio. Proveedor: ${dato("proveedores", "infraestructura")}`],
       ])}
       <p>También podemos entregar datos a autoridades cuando la ley lo exija, o a un sucesor si el negocio cambia de titular, manteniendo estas garantías. <strong>No vendemos datos personales.</strong></p>

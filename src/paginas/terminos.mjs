@@ -101,7 +101,8 @@ export default {
       <p>La app, su software, diseño y marca pertenecen a ${operador} o a sus licenciantes. Te damos una licencia personal, limitada, revocable y no transferible para usar la app. Las marcas y fotos de los locales pertenecen a sus titulares.</p>
     `),
     seccion("terceros", "Servicios de terceros", `
-      <p>El servicio usa o enlaza servicios como WhatsApp, Google, mapas y tiendas de aplicaciones, que tienen sus propias condiciones. No controlamos esos servicios.</p>
+      <p>El servicio usa o enlaza servicios como WhatsApp, Google (incluido Google Maps) y tiendas de aplicaciones, que tienen sus propias condiciones. No controlamos esos servicios.</p>
+      <p>Los mapas, direcciones y rutas los provee Google Maps. Al usarlos aceptas los <a href="https://maps.google.com/help/terms_maps/" rel="noopener" target="_blank">Términos adicionales de Google Maps</a> y la <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Política de Privacidad de Google</a>. La precisión de mapas, direcciones y tiempos estimados no está garantizada.</p>
     `),
     seccion("disponibilidad", "Disponibilidad", `
       <p>Trabajamos para mantener el servicio disponible, pero puede haber interrupciones por mantenimiento, conectividad o causas externas. La ubicación y las notificaciones dependen del teléfono, sus permisos y la red. Podemos actualizar funciones y exigir la versión más reciente de la app.</p>
